@@ -71,7 +71,6 @@ Interactive dashboards compare stock prices with quarterly revenues for both com
 ```
 Tesla_GameStop_Stock_Analysis.ipynb
 README.md
-images/
 ```
 
 ---
